@@ -1,0 +1,112 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[slovene]{babel}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+
+\title{Spletna stran za avtoservis}
+\author{Luka Jesenšek}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Opis spletne strani}
+
+Izdelal sem spletno stran za avtoservis. Uporabnik si lahko ogleda storitve, cene in kontaktne podatke. Na voljo je tudi obrazec za naročanje na servis.
+
+\section{Struktura projekta}
+
+\begin{itemize}
+    \item index.html - začetna stran
+    \item storitve.html - storitve in cenik
+    \item narocanje.html - obrazec za naročanje
+    \item style.css - oblikovanje
+    \item README.md - opis projekta 
+    \item .gitignore - datoteke, ki jih Git ignorira
+    \item .github/workflows/pages.yml - avtomatizirana objava
+\end{itemize}
+\newpage
+\section{Podstrani}
+
+\subsection{Začetna stran}
+
+Na začetni strani je kratkaa predstavitev avtoservisa in glavnih storitev (slika \ref{slika1}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{index.png}
+    \caption{Začetna stran}
+    \label{slika1}
+\end{figure}
+
+\subsection{Storitve}
+
+Na tej strani so v tabeli prikazane stotitve in njihove cene (slika \ref{slika2}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{storitve.png}
+    \caption{Storitve in cenik}
+    \label{slika2}
+\end{figure}
+\newpage
+\subsection{Naročanje}
+
+Uporabnik lahko vnese svoje podatke, podatke o vozilu ter izbere storitev, datum in uro (slika \ref{slika3}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{narocanje.png}
+    \caption{Obrazec za naročanje}
+    \label{slika3}
+\end{figure}
+
+Vse tri strani so med seboj povezane z nav. menijem.
+
+\section{Uporabljene tehnologije in orodja}
+
+\begin{itemize}
+    \item HTML - izdelava spletne strani
+    \item CSS - oblikovanje
+    \item VS Code - pisanje kode
+    \item Git Bash in GitHub (Pages in Actions) - upravljanje različic, shranjevanje in samodejna objava spletne strani
+    \item Draw.io - izdelava wireframeov
+    \item Overleaf in LaTeX - izdelava dokunentacije
+\end{itemize}
+
+Pri izdelavi GitHub Actions sem si pomagal s ChatGPT.
+
+\section{Samodejna objava}
+
+Spletna stran se s pomočjo GitHub Actions samodejno objavi ob spremembi HTML ali CSS datotek na main.
+
+To sem preveril tako, da sem spremenil naslov začetne strani.
+
+\section{Lokalni zagon}
+
+Projekt prenesemo z ukazom:
+
+\begin{verbatim}
+git clone https://github.com/ljesensek6/avtoservis.git
+\end{verbatim}
+
+Nato odpremo mapo avtoservis in datoteko index.html odpremo v brskalniku.
+
+\section{Uporaba spletne strani}
+
+Uporabnik se med stranmi premika s pomočjo menija. Ogleda si lahko storitve in cene ter izpolni obrazec za naročane.
+
+\section{Povezave}
+
+GitHub repozitorij:
+
+\url{https://github.com/ljesensek6/avtoservis}
+
+Spletna stran:
+
+\url{https://ljesensek6.github.io/avtoservis/}
+
+\end{document}
