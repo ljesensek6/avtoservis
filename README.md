@@ -19,3 +19,7 @@ Namen projekta je izdelava spletne strani za avtoservis.
 ## Avtor
 
 Luka Jesenšek
+
+## Spletna stran
+
+[Spletna stran avtoservisa](https://ljesensek6.github.io/avtoservis/)
